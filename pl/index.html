@@ -1,0 +1,1087 @@
+<!DOCTYPE html>
+<html lang="pl" class="scroll-smooth"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Poya Fakour | Doktorant meteorologii i klimatologii</title>
+  <link rel="alternate" hreflang="nl" href="https://poyafakour.github.io/nl/">
+  <link rel="alternate" hreflang="de" href="https://poyafakour.github.io/de/">
+  <link rel="alternate" hreflang="fa" href="https://poyafakour.github.io/fa/">
+  <link rel="canonical" href="https://poyafakour.github.io/pl/">
+  <link rel="alternate" hreflang="en" href="https://poyafakour.github.io/">
+  <link rel="alternate" hreflang="pl" href="https://poyafakour.github.io/pl/">
+  <link rel="alternate" hreflang="x-default" href="https://poyafakour.github.io/">
+  <meta name="description" content="Poya Fakour, doktorant klimatologii na Uniwersytecie Jagiellońskim. Badania ekstremalnych opadów i ryzyka klimatycznego. Szuka stanowiska postdoc.">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500&amp;family=Source+Sans+3:ital,wght@0,300;0,400;0,600;0,700;1,400&amp;family=JetBrains+Mono:wght@400;500&amp;display=swap" rel="stylesheet">
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            tealaccent: '#0B6E75',
+            navyaccent: '#1F4E79',
+            mutedtext: '#5A626A',
+            softdate: '#7a8694',
+            paper: '#FAFAFA',
+            ink: '#161B22',
+            borderline: '#D8DEE4',
+          },
+          fontFamily: {
+            sans: ['"Source Sans 3"', 'system-ui', '-apple-system', 'sans-serif'],
+            inter: ['"Inter"', 'system-ui', '-apple-system', 'sans-serif'],
+            mono: ['"JetBrains Mono"', 'monospace'],
+          },
+        },
+      },
+    };
+  </script>
+  <style>
+    /* Square corners */
+    *, *::before, *::after {
+      border-radius: 0px !important;
+    }
+
+    body {
+      background-color: #FAFAFA;
+      color: #161B22;
+      font-family: 'Source Sans 3', system-ui, -apple-system, sans-serif;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    /* Cover background */
+    .meteo-cover-pattern {
+      background-color: #0F2B46;
+      background-image: 
+        radial-gradient(circle at 80% 30%, rgba(11, 110, 117, 0.55) 0%, transparent 55%),
+        radial-gradient(circle at 20% 80%, rgba(31, 78, 121, 0.8) 0%, transparent 60%),
+        repeating-linear-gradient(
+          -18deg,
+          rgba(255, 255, 255, 0.03) 0px,
+          rgba(255, 255, 255, 0.03) 1px,
+          transparent 1px,
+          transparent 24px
+        );
+    }
+
+    .media-box {
+      position: relative;
+      overflow: hidden;
+    }
+
+    /* 125% view on computer screens */
+    @media screen and (min-width: 1280px) {
+      html { zoom: 1.25; }
+    }
+
+    /* Scrollbar */
+    ::-webkit-scrollbar {
+      width: 8px;
+      height: 8px;
+    }
+    ::-webkit-scrollbar-track {
+      background: #F0F2F5;
+    }
+    ::-webkit-scrollbar-thumb {
+      background: #1F4E79;
+    }
+    ::-webkit-scrollbar-thumb:hover {
+      background: #0B6E75;
+    }
+  </style>
+<script type="text/javascript">
+    (function(c,l,a,r,i,t,y){
+        c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};
+        t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;
+        y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
+    })(window, document, "clarity", "script", "zmbupr999a");
+</script><link rel="icon" href="/favicon.ico" sizes="any" />
+<link rel="icon" type="image/png" sizes="192x192" href="/icon.png" /></head>
+<body class="bg-paper text-ink selection:bg-tealaccent selection:text-white">
+
+  <!-- Notification -->
+  <div id="toast-box" class="fixed bottom-5 right-5 z-50 bg-ink text-white border-l-4 border-tealaccent px-5 py-3.5 shadow-lg max-w-sm text-sm hidden">
+    <div class="flex items-center justify-between gap-4">
+      <span id="toast-message"></span>
+      <button onclick="hideToast()" class="text-gray-400 hover:text-white font-mono text-xs uppercase tracking-wider">Zamknij</button>
+    </div>
+  </div>
+
+  <!-- Header -->
+  <header class="sticky top-0 z-40 bg-white/95 backdrop-blur border-b border-borderline">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex items-center justify-between h-14">
+        
+        <a href="#top" class="font-bold tracking-wider text-tealaccent text-base sm:text-lg uppercase">
+          POYA FAKOUR
+        </a>
+        
+        <nav class="hidden md:flex items-center space-x-4 text-sm font-semibold text-gray-700">
+          <a href="#about" class="hover:text-tealaccent transition-colors">O mnie</a>
+          <a href="#award" class="hover:text-tealaccent transition-colors">Nagroda</a>
+          <a href="#articles" class="hover:text-tealaccent transition-colors">Artykuły</a>
+          <a href="#experience" class="hover:text-tealaccent transition-colors">Doświadczenie</a>
+          <a href="#publications" class="hover:text-tealaccent transition-colors">Publikacje</a>
+          <a href="#conferences" class="hover:text-tealaccent transition-colors">Konferencje</a>
+          <a href="#skills" class="hover:text-tealaccent transition-colors">Umiejętności</a>
+        </nav>
+        
+        <div class="flex items-center gap-2">
+          
+          <div class="flex items-center border border-borderline text-[11px] font-mono font-semibold"><a href="../" class="px-1.5 py-1 hover:text-tealaccent">EN</a><a href="../pl/" class="px-1.5 py-1 bg-tealaccent text-white">PL</a><a href="../fa/" class="px-1.5 py-1 hover:text-tealaccent">FA</a><details class="relative"><summary class="list-none cursor-pointer px-1.5 py-1 border-l border-borderline" aria-label="More languages">+</summary><div class="absolute right-0 mt-1 bg-white border border-borderline shadow-lg"><a href="../de/" class="px-1.5 py-1 block hover:text-tealaccent">DE</a><a href="../nl/" class="px-1.5 py-1 block hover:text-tealaccent">NL</a></div></details></div>
+          <button onclick="toggleMobileMenu()" class="md:hidden p-2 border border-borderline text-ink hover:bg-gray-100" aria-label="Otwórz menu">
+            <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path stroke-linecap="square" stroke-linejoin="miter" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path>
+            </svg>
+          </button>
+        </div>
+      </div>
+      
+      <div id="mobile-menu" class="hidden md:hidden border-t border-borderline py-3 space-y-2 text-sm font-semibold">
+        <a href="#about" onclick="toggleMobileMenu()" class="block py-1.5 px-2 hover:bg-gray-100 hover:text-tealaccent">O mnie i zainteresowania</a>
+        <a href="#award" onclick="toggleMobileMenu()" class="block py-1.5 px-2 hover:bg-gray-100 hover:text-tealaccent">Nagroda EMS (YSCA 2026)</a>
+        <a href="#articles" onclick="toggleMobileMenu()" class="block py-1.5 px-2 hover:bg-gray-100 hover:text-tealaccent">Najnowsze artykuły (pierwszy autor)</a>
+        <a href="#experience" onclick="toggleMobileMenu()" class="block py-1.5 px-2 hover:bg-gray-100 hover:text-tealaccent">Doświadczenie</a>
+        <a href="#publications" onclick="toggleMobileMenu()" class="block py-1.5 px-2 hover:bg-gray-100 hover:text-tealaccent">Publikacje i recenzje</a>
+        <a href="#conferences" onclick="toggleMobileMenu()" class="block py-1.5 px-2 hover:bg-gray-100 hover:text-tealaccent">Wystąpienia konferencyjne</a>
+        <a href="#skills" onclick="toggleMobileMenu()" class="block py-1.5 px-2 hover:bg-gray-100 hover:text-tealaccent">Umiejętności i szkolenia</a>
+        
+      </div>
+    </div>
+  </header>
+  
+  <main id="top" class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 pt-6 pb-20 space-y-12">
+
+    <!-- Profile header -->
+    <section class="bg-white border border-borderline shadow-xs">
+      
+      <div class="media-box w-full h-56 sm:h-72 md:h-80 meteo-cover-pattern border-b border-borderline relative">
+        <img src="../cover.webp" alt="Atmospheric and Meteorological Research Cover" class="w-full h-full object-cover">
+        
+      </div>
+      
+      <div class="px-6 sm:px-8 pb-8 relative">
+        <div class="flex flex-col md:flex-row md:items-end justify-between gap-6">
+          
+          <div class="flex flex-col sm:flex-row sm:items-end gap-5 -mt-16 sm:-mt-20 relative z-10">
+            <div class="media-box w-36 h-44 sm:w-40 sm:h-48 bg-gray-100 border-4 border-white outline outline-1 outline-borderline shadow-sm shrink-0">
+              <img src="../profile.webp" alt="Poya Fakour Portrait" class="w-full h-full object-cover">
+              
+            </div>
+            
+            <div class="pt-1 sm:pt-20 sm:pb-1">
+              <h1 class="text-3xl sm:text-4xl font-bold tracking-tight text-ink">
+                Poya Fakour
+              </h1>
+              <p class="text-base sm:text-lg font-semibold text-navyaccent mt-0.5">
+                Doktorant w dziedzinie nauk o Ziemi i środowisku | Meteorologia i klimatologia
+              </p>
+              <p class="text-sm text-mutedtext mt-1 flex flex-wrap items-center gap-x-3 gap-y-1">
+                <span>Uniwersytet Jagielloński, Kraków, Polska</span>
+                <span>•</span>
+                <span>Członek Royal Meteorological Society (RMS) i European Geosciences Union (EGU)</span>
+              </p>
+            </div>
+          </div>
+        </div>
+        
+        <div class="mt-6 pt-5 border-t border-borderline flex flex-nowrap items-center gap-1.5 overflow-x-auto pb-1">
+          <a href="mailto:poya.fakour@doctoral.uj.edu.pl" class="inline-flex items-center gap-1.5 px-2.5 py-1.5 bg-tealaccent text-white text-xs font-semibold hover:bg-navyaccent transition-colors whitespace-nowrap shrink-0" target="_blank" rel="noopener noreferrer">
+            <svg class="w-3.5 h-3.5 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path stroke-linecap="square" stroke-linejoin="miter" stroke-width="2" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"></path>
+            </svg>
+            <span>poya.fakour@doctoral.uj.edu.pl</span>
+          </a>
+
+          <button onclick="copyEmail()" class="inline-flex items-center gap-1.5 px-2.5 py-1.5 bg-white border border-borderline text-ink text-xs font-semibold hover:border-tealaccent hover:text-tealaccent transition-colors whitespace-nowrap shrink-0" title="Copy email address">
+            <svg class="w-3.5 h-3.5 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path stroke-linecap="square" stroke-linejoin="miter" stroke-width="2" d="M8 16H6a2 2 0 01-2-2V6a2 2 0 012-2h8a2 2 0 012 2v2m-6 12h8a2 2 0 002-2v-8a2 2 0 00-2-2h-8a2 2 0 00-2 2v8a2 2 0 002 2z"></path>
+            </svg>
+            <span>Kopiuj e-mail</span>
+          </button>
+
+          <a href="https://www.linkedin.com/in/poya-fakour/" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 px-2.5 py-1.5 bg-white border border-navyaccent text-navyaccent text-xs font-semibold hover:bg-navyaccent hover:text-white transition-colors whitespace-nowrap shrink-0">
+            <span class="font-mono font-bold text-[11px]">in</span>
+            <span>LinkedIn</span>
+          </a>
+
+          <a href="https://orcid.org/0000-0003-1011-5939" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 px-2.5 py-1.5 bg-white border border-borderline text-ink text-xs font-semibold hover:border-tealaccent hover:text-tealaccent transition-colors whitespace-nowrap shrink-0">
+            <span class="font-mono font-bold text-[11px] text-tealaccent">iD</span>
+            <span>ORCID</span>
+          </a>
+
+          <a href="https://scholar.google.com/citations?user=At-afZEAAAAJ&amp;hl=en&amp;oi=ao" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 px-2.5 py-1.5 bg-white border border-borderline text-ink text-xs font-semibold hover:border-tealaccent hover:text-tealaccent transition-colors whitespace-nowrap shrink-0">
+            <svg class="w-3.5 h-3.5 text-navyaccent shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path stroke-linecap="square" stroke-linejoin="miter" stroke-width="2" d="M12 14l9-5-9-5-9 5 9 5zm0 0l6.16-3.422a12.083 12.083 0 01.665 6.479A11.952 11.952 0 0012 20.055a11.952 11.952 0 00-6.824-2.998 12.078 12.078 0 01.665-6.479L12 14z"></path>
+            </svg>
+            <span>Google Scholar</span>
+          </a>
+
+          <a href="https://www.researchgate.net/profile/Poya-Fakour" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 px-2.5 py-1.5 bg-white border border-borderline text-ink text-xs font-semibold hover:border-tealaccent hover:text-tealaccent transition-colors whitespace-nowrap shrink-0">
+            <span class="font-mono font-bold text-[11px] text-tealaccent">RG</span>
+            <span>ResearchGate</span>
+          </a>
+
+          <a href="https://www.webofscience.com/wos/author/record/QNZ-8781-2026" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 px-2.5 py-1.5 bg-white border border-borderline text-ink text-xs font-semibold hover:border-tealaccent hover:text-tealaccent transition-colors whitespace-nowrap shrink-0">
+            <span class="font-mono font-bold text-[11px] text-navyaccent">WoS</span>
+            <span>Web of Science</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- About -->
+    <section id="about" class="bg-white border border-borderline p-6 sm:p-8">
+      <div class="border-b border-tealaccent/30 pb-2 mb-5">
+        <h2 class="text-lg font-bold uppercase tracking-wider text-tealaccent">
+          Profil i zainteresowania badawcze
+        </h2>
+      </div>
+
+      <p class="text-base sm:text-[17px] leading-relaxed text-gray-800">
+        Doktorant meteorologii i klimatologii na Uniwersytecie Jagiellońskim, oczekujący na obronę,
+        <strong class="font-semibold text-ink">poszukujący stanowiska typu postdoc w naukach o atmosferze</strong>. Zajmuję się analizą <strong class="font-semibold text-ink">danych z reanaliz (ERA5, E-Obs) i wielomodelowych projekcji klimatu (CMIP5/6, CORDEX, NEX-GDDP)</strong>
+        w celu badania zagrożeń związanych z ekstremalnymi opadami, obszarów na nie podatnych oraz wielkoskalowej dynamiki atmosfery. Jestem członkiem Royal Meteorological Society (<strong class="font-semibold text-ink">RMS</strong>) i European Geosciences Union (<strong class="font-semibold text-ink">EGU</strong>) oraz laureatem
+        <strong class="font-semibold text-ink">nagrody Young Scientist Conference Award (YSCA 2026)</strong> przyznawanej przez European Meteorological Society (<strong class="font-semibold text-ink">EMS</strong>). Angażuję się w rozwój otwartej nauki o ryzyku klimatycznym i chętnie włączę się we wspólne badania z meteorologii i dynamiki klimatu.
+      </p>
+      
+      <div class="mt-6 pt-5 border-t border-borderline">
+        <h3 class="text-xs font-bold uppercase tracking-wider text-navyaccent mb-3">
+          Główne zainteresowania badawcze
+        </h3>
+        <div class="flex flex-wrap gap-2">
+          <span class="px-3 py-1.5 bg-navyaccent/5 border border-navyaccent/25 text-sm font-medium text-ink">Nauki o atmosferze</span>
+          <span class="px-3 py-1.5 bg-navyaccent/5 border border-navyaccent/25 text-sm font-medium text-ink">Ekstremalne zjawiska pogodowe i opady</span>
+          <span class="px-3 py-1.5 bg-navyaccent/5 border border-navyaccent/25 text-sm font-medium text-ink">Korekcja błędów systematycznych i ekstrema</span>
+          <span class="px-3 py-1.5 bg-navyaccent/5 border border-navyaccent/25 text-sm font-medium text-ink">Analiza synoptyczna</span>
+          <span class="px-3 py-1.5 bg-navyaccent/5 border border-navyaccent/25 text-sm font-medium text-ink">Skutki zmian klimatu</span>
+          <span class="px-3 py-1.5 bg-navyaccent/5 border border-navyaccent/25 text-sm font-medium text-ink">Analiza skutków społeczno-ekonomicznych</span>
+          <span class="px-3 py-1.5 bg-navyaccent/5 border border-navyaccent/25 text-sm font-medium text-ink">Uczenie maszynowe i prognozy oparte na AI</span>
+          <span class="px-3 py-1.5 bg-navyaccent/5 border border-navyaccent/25 text-sm font-medium text-ink">Teledetekcja</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- Award -->
+    <section id="award" class="bg-white border border-borderline">
+      <div class="border-b border-borderline px-6 sm:px-8 py-4 bg-slate-50 flex flex-wrap items-center justify-between gap-2">
+        <h2 class="text-lg font-bold uppercase tracking-wider text-tealaccent inline-flex items-center gap-2">
+          <svg class="w-5 h-5 text-tealaccent shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+            <circle cx="12" cy="9" r="5" stroke-width="2"></circle>
+            <path stroke-linecap="square" stroke-linejoin="miter" stroke-width="2" d="M9 13.5L7 21l5-2.5L17 21l-2-7.5"></path>
+          </svg>
+          <span>Nagrody i wyróżnienia</span>
+        </h2>
+        <span class="font-mono text-xs font-semibold uppercase tracking-wider px-2.5 py-1 bg-navyaccent text-white">
+          Wrzesień 2026 • Utrecht, Holandia
+        </span>
+      </div>
+
+      <div class="grid grid-cols-1 lg:grid-cols-12">
+        
+        <div class="lg:col-span-5 media-box bg-slate-100 border-b lg:border-b-0 lg:border-r border-borderline min-h-[260px] sm:min-h-[300px] flex items-center justify-center">
+          <img src="../award.webp" alt="Receiving EMS Young Scientist Conference Award 2026" class="w-full h-full object-cover">
+          
+        </div>
+        
+        <div class="lg:col-span-7 p-6 sm:p-8 flex flex-col justify-center">
+          <div class="text-xs font-mono uppercase tracking-wider text-navyaccent font-semibold mb-1">
+            European Meteorological Society (EMS)
+          </div>
+          <h3 class="text-xl sm:text-2xl font-bold text-ink mb-4 flex items-center gap-2.5">
+            <svg class="w-6 h-6 text-tealaccent shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+              <circle cx="12" cy="9" r="5" stroke-width="2"></circle>
+              <path stroke-linecap="square" stroke-linejoin="miter" stroke-width="2" d="M9 13.5L7 21l5-2.5L17 21l-2-7.5"></path>
+            </svg>
+            <span>EMS Young Scientist Conference Award (YSCA)</span>
+          </h3>
+          <blockquote class="border-l-4 border-tealaccent pl-4 sm:pl-5 py-1 text-base leading-relaxed text-gray-800">
+            „Bardzo się cieszę, że mogłem uczestniczyć w dorocznej konferencji European Meteorological Society (<strong class="text-navyaccent font-semibold">#EMS2026</strong>) w Utrechcie w Holandii. Tegoroczna konferencja EMS była dla mnie szczególna, ponieważ miałem zaszczyt otrzymać nagrodę EMS Young Scientist Conference Award (<strong class="text-navyaccent font-semibold">#YSCA</strong>), którą wręczył mi <strong class="font-semibold text-ink">Dr. Jörg Steinwagner</strong>, wiceprezes EMS. Wyróżnienie moich badań tą nagrodą to dla mnie wielki zaszczyt i duża zachęta do dalszej pracy. Jestem wdzięczny za <span class="text-tealaccent font-semibold">.”</span>.”
+          </blockquote>
+        </div>
+      </div>
+    </section>
+
+    <!-- Recent articles -->
+    <section id="articles" class="space-y-4">
+      <div class="bg-white border border-borderline px-6 sm:px-8 py-4 flex flex-wrap items-center justify-between gap-2">
+        <div>
+          <h2 class="text-lg font-bold uppercase tracking-wider text-tealaccent">
+            Najnowsze publikacje (pierwszy autor)
+          </h2>
+          <p class="text-xs text-mutedtext mt-0.5">
+            Wybrane recenzowane prace o ryzyku ekstremalnych opadów i zmianach klimatu
+          </p>
+        </div>
+        <a href="#publications" class="text-xs font-semibold uppercase tracking-wider text-navyaccent hover:text-tealaccent underline">
+          Pełna lista publikacji →
+        </a>
+      </div>
+      
+      <div class="grid grid-cols-1 lg:grid-cols-3 gap-6 items-stretch">
+
+        <!-- Article 1 -->
+        <article class="bg-white border border-borderline flex flex-col justify-between">
+          <div>
+            
+            <div class="media-box w-full h-52 bg-slate-100 border-b border-borderline relative">
+              <img src="../ga-1.webp" alt="Graphical Abstract: Northwest Iran Extreme Precipitation" class="w-full h-full object-cover">
+              
+            </div>
+            
+            <div class="p-5 sm:p-6">
+              <div class="flex items-center justify-between gap-2 mb-2">
+                <span class="font-inter font-normal text-[0.72rem] text-softdate tracking-normal" data-posted="2025-04-01"></span>
+                <span class="font-inter font-normal text-[0.72rem] text-softdate">01.04.2025</span>
+              </div>
+
+              <h3 class="text-base sm:text-lg font-bold text-ink leading-snug">
+                Risk Assessment of Extreme Precipitation in Northwest Iran in the Light of Changing Climate
+              </h3>
+              <p class="text-xs font-semibold italic text-tealaccent mt-1">
+                International Journal of Climatology (RMetS)
+              </p>
+              
+              <div class="mt-3 text-sm text-gray-700 leading-relaxed space-y-2.5">
+                <p>
+                  Z radością informuję, że mój najnowszy artykuł <em>“Risk Assessment of Extreme Precipitation in Northwest Iran in the Light of Changing Climate”</em> został właśnie opublikowany w czasopiśmie <strong>International Journal of Climatology (Royal Meteorological Society (RMetS))</strong>.
+                </p>
+                <p>
+                  W tej pracy oceniamy podatność północno-zachodniego Iranu na ekstremalne opady w zmieniających się warunkach klimatycznych, wykorzystując dane wieloletnie i analizę przestrzenną. Wyniki mogą wesprzeć planowanie adaptacji i zarządzanie ryzykiem w regionach półsuchych.
+                </p>
+                <div id="more-art-1" class="hidden space-y-2 pt-1 border-t border-borderline/60 text-xs text-gray-600">
+                  <p>
+                    Dziękuję wszystkim, którzy wspierali mnie na tej drodze! Jestem głęboko wdzięczny, że <strong>prof. Zbigniew Ustrnul</strong> i <strong>prof. Agnieszka Wypych</strong> stale służyli mi radą i wsparciem w trakcie tych badań.
+                  </p>
+                  <p class="font-mono text-[11px] text-navyaccent">
+                    #ClimateChange #ExtremePrecipitation #NorthwestIran #Climatology #RiskAssessment #GIS #ERA5 #ScientificPublication
+                  </p>
+                </div>
+                <button onclick="toggleArticleText('more-art-1', this)" class="text-xs font-semibold text-navyaccent hover:text-tealaccent underline">
+                  Czytaj całą notkę +
+                </button>
+              </div>
+            </div>
+          </div>
+          
+          <div class="px-5 sm:px-6 py-3.5 bg-slate-50 border-t border-borderline flex items-center justify-between gap-2">
+            <a href="https://doi.org/10.1002/joc.8854" target="_blank" rel="noopener noreferrer" class="px-3 py-1.5 bg-navyaccent text-white text-xs font-semibold uppercase tracking-wider hover:bg-tealaccent transition-colors">
+              Przeczytaj artykuł →
+            </a>
+            <a href="https://doi.org/10.1002/joc.8854" target="_blank" rel="noopener noreferrer" class="font-mono text-[11px] text-mutedtext hover:text-navyaccent truncate">
+              DOI: 10.1002/joc.8854
+            </a>
+          </div>
+        </article>
+
+        <!-- Article 2 -->
+        <article class="bg-white border border-borderline flex flex-col justify-between">
+          <div>
+            
+            <div class="media-box w-full h-52 bg-slate-100 border-b border-borderline relative">
+              <img src="../ga-2.webp" alt="Graphical Abstract: Middle East Extreme Precipitation 1941-2100" class="w-full h-full object-cover">
+              
+            </div>
+            
+            <div class="p-5 sm:p-6">
+              <div class="flex items-center justify-between gap-2 mb-2">
+                <span class="font-inter font-normal text-[0.72rem] text-softdate tracking-normal" data-posted="2026-01-04"></span>
+                <span class="font-inter font-normal text-[0.72rem] text-softdate">04.01.2026</span>
+              </div>
+
+              <h3 class="text-base sm:text-lg font-bold text-ink leading-snug">
+                From Past to Future: Risk Assessment and Identification of Susceptible Areas to Extreme Precipitation Under Changing Climate Across the Middle East
+              </h3>
+              <p class="text-xs font-semibold italic text-tealaccent mt-1">
+                International Journal of Climatology (RMetS)
+              </p>
+              
+              <div class="mt-3 text-sm text-gray-700 leading-relaxed space-y-2.5">
+                <p class="font-bold text-ink">
+                  Czy Bliski Wschód jest przygotowany na ekstremalne opady?
+                </p>
+                <p>
+                  Nasze badanie ocenia podatność całego regionu na ekstremalne opady w okresie <strong>160 lat (1941–2100)</strong>. W scenariuszu SSP5-8.5 prawie <strong>80%</strong> obszaru Bliskiego Wschodu znajdzie się do 2100 r. w kategoriach zagrożenia (<strong>35%</strong> w kategorii „wysokie ryzyko”), a nowe strefy pojawią się na południu Arabii Saudyjskiej, w ZEA i Omanie.
+                </p>
+                <div id="more-art-2" class="hidden space-y-2 pt-1 border-t border-borderline/60 text-xs text-gray-600">
+                  <p>
+                    W ostatnich latach byliśmy świadkami niszczycielskich powodzi w Iranie, ZEA, Arabii Saudyjskiej, Turcji i krajach sąsiednich, które podważają tradycyjny obraz Bliskiego Wschodu jako regionu stale suchego. Północno-zachodni i zachodni Iran oraz duża część Turcji konsekwentnie okazują się strefami wysokiego ryzyka, od trendów historycznych po projekcje, a południe Arabii Saudyjskiej, ZEA i Oman przechodzą od „braku ryzyka” do „wysokiego ryzyka”, co pomaga wyjaśnić ostatnie ekstrema, takie jak powodzie z kwietnia 2024 r.
+                  </p>
+                  <p>
+                    Dziękuję za współpracę, którą byli <strong>Prof. Zbigniew Ustrnul</strong> i <strong>Prof. Ali Reza Massah Bavani</strong> przy tej pracy, a Uniwersytetowi Jagiellońskiemu za wsparcie badań.
+                  </p>
+                  <p class="font-mono text-[11px] text-navyaccent">
+                    #ClimateChange #ExtremePrecipitation #RiskAssessment #FloodRisk #MiddleEast #Iran #Turkey #UAE
+                  </p>
+                </div>
+                <button onclick="toggleArticleText('more-art-2', this)" class="text-xs font-semibold text-navyaccent hover:text-tealaccent underline">
+                  Czytaj całą notkę +
+                </button>
+              </div>
+            </div>
+          </div>
+          
+          <div class="px-5 sm:px-6 py-3.5 bg-slate-50 border-t border-borderline flex items-center justify-between gap-2">
+            <a href="https://doi.org/10.1002/joc.70250" target="_blank" rel="noopener noreferrer" class="px-3 py-1.5 bg-navyaccent text-white text-xs font-semibold uppercase tracking-wider hover:bg-tealaccent transition-colors">
+              Przeczytaj artykuł →
+            </a>
+            <a href="https://doi.org/10.1002/joc.70250" target="_blank" rel="noopener noreferrer" class="font-mono text-[11px] text-mutedtext hover:text-navyaccent truncate">
+              DOI: 10.1002/joc.70250
+            </a>
+          </div>
+        </article>
+
+        <!-- Article 3 -->
+        <article class="bg-white border border-borderline flex flex-col justify-between">
+          <div>
+            
+            <div class="media-box w-full h-52 bg-slate-100 border-b border-borderline relative">
+              <img src="../ga-3.webp" alt="Graphical Abstract: North-Central Europe Extreme Precipitation" class="w-full h-full object-cover">
+              
+            </div>
+            
+            <div class="p-5 sm:p-6">
+              <div class="flex items-center justify-between gap-2 mb-2">
+                <span class="font-inter font-normal text-[0.72rem] text-softdate tracking-normal" data-posted="2026-11-17"></span>
+                <span class="font-inter font-normal text-[0.72rem] text-softdate">17.11.2026</span>
+              </div>
+
+              <h3 class="text-base sm:text-lg font-bold text-ink leading-snug">
+                Climate Driven Risk Assessment: Identifying Susceptible Areas and Future Shifts in Extreme Precipitation Across North-Central Europe
+              </h3>
+              <p class="text-xs font-semibold italic text-tealaccent mt-1">
+                Scientific Reports (Nature Portfolio)
+              </p>
+              
+              <div class="mt-3 text-sm text-gray-700 leading-relaxed space-y-2.5">
+                <p class="font-bold text-ink">
+                  Gdzie w Europie ekstremalne opady staną się większym problemem w nadchodzących dekadach?
+                </p>
+                <p>
+                  Nasze wyniki wskazują, że pod koniec stulecia geografia ryzyka ekstremalnych opadów w północno-środkowej Europie może wyglądać zupełnie inaczej. Historycznie obszary wysokiego ryzyka skupiały się głównie na atlantyckim wybrzeżu Norwegii, natomiast projekcje w scenariuszu wysokich emisji wskazują na ich znaczne rozszerzenie na niemal całą Skandynawię i dużą część Europy Środkowej.
+                </p>
+                <div id="more-art-3" class="hidden space-y-2 pt-1 border-t border-borderline/60 text-xs text-gray-600">
+                  <p>
+                    Wyzwaniem jest zrozumienie nie tylko tego, jak ekstremalne opady mogą się nasilać, ale też gdzie te zmiany mogą wystąpić. Cieszę się ze współpracy, którą tworzyli <strong>Prof. Zbigniew Ustrnul</strong> i <strong>Prof. Gabriele Messori</strong> przy tych badaniach.
+                  </p>
+                  <p class="font-mono text-[11px] text-navyaccent">
+                    #ExtremePrecipitation #ClimateChange #ScientificReports #ClimateRisk #NorthCentralEurope #Climatology #ClimateAdaptation
+                  </p>
+                </div>
+                <button onclick="toggleArticleText('more-art-3', this)" class="text-xs font-semibold text-navyaccent hover:text-tealaccent underline">
+                  Czytaj całą notkę +
+                </button>
+              </div>
+            </div>
+          </div>
+          
+          <div class="px-5 sm:px-6 py-3.5 bg-slate-50 border-t border-borderline flex items-center justify-between gap-2">
+            <a href="https://doi.org/10.1038/s41598-026-65636-9" target="_blank" rel="noopener noreferrer" class="px-3 py-1.5 bg-tealaccent text-white text-xs font-semibold uppercase tracking-wider hover:bg-navyaccent transition-colors">
+              Przeczytaj artykuł →
+            </a>
+            <a href="https://doi.org/10.1038/s41598-026-65636-9" target="_blank" rel="noopener noreferrer" class="font-mono text-[11px] text-mutedtext hover:text-navyaccent truncate">
+              DOI: 10.1038/s41598-026-65636-9
+            </a>
+          </div>
+        </article>
+
+      </div>
+    </section>
+
+    <!-- Highlights -->
+    <section class="grid grid-cols-1 md:grid-cols-3 gap-6">
+      <div class="bg-white border border-borderline border-t-4 border-t-navyaccent p-6">
+        <h3 class="text-sm font-bold uppercase tracking-wider text-navyaccent mb-2">
+          Metody i dane
+        </h3>
+        <p class="text-sm text-gray-800 leading-relaxed">
+          ERA5, E-Obs, CMIP5/6, CORDEX, NEX-GDDP, wskaźniki ETCCDI, korekcja błędów, analiza synoptyczna, Python, R, GIS.
+        </p>
+      </div>
+
+      <div class="bg-white border border-borderline border-t-4 border-t-tealaccent p-6">
+        <h3 class="text-sm font-bold uppercase tracking-wider text-tealaccent mb-2">
+          Dydaktyka (+215 godz.)
+        </h3>
+        <p class="text-sm text-gray-800 leading-relaxed">
+          Meteorologia i klimatologia, klimaty Ziemi, zmiany klimatu, przeszłe i przyszłe zmiany klimatu, strategie adaptacji.
+        </p>
+      </div>
+
+      <div class="bg-white border border-borderline border-t-4 border-t-navyaccent p-6">
+        <h3 class="text-sm font-bold uppercase tracking-wider text-navyaccent mb-2">
+          Konferencje i szkoły
+        </h3>
+        <p class="text-sm text-gray-800 leading-relaxed">
+          EMS (2024–2026), EGU (2025–2026), ICEM (2025), GEOTRENDS (2025); CLIMES, CNR-ISAC, Una Europa &amp; AI schools.
+        </p>
+      </div>
+    </section>
+
+    <!-- Education and experience -->
+    <section id="experience" class="grid grid-cols-1 lg:grid-cols-2 gap-6">
+      
+      <div class="bg-white border border-borderline p-6 sm:p-8">
+        <div class="border-b border-tealaccent/30 pb-2 mb-6">
+          <h2 class="text-lg font-bold uppercase tracking-wider text-tealaccent">
+            Wykształcenie
+          </h2>
+        </div>
+
+        <div class="space-y-6">
+          
+          <div class="border-l-2 border-tealaccent pl-4">
+            <div class="flex flex-wrap justify-between items-baseline gap-2">
+              <h3 class="font-bold text-base text-ink">Uniwersytet Jagielloński</h3>
+              <span class="font-mono text-xs font-semibold text-navyaccent">10.2022 – 09.2026</span>
+            </div>
+            <p class="text-sm font-semibold text-tealaccent">
+              Doktorant w dziedzinie nauk o Ziemi i środowisku • Kraków, Polska
+            </p>
+            <ul class="mt-2 space-y-1.5 text-sm text-gray-700 list-disc list-inside">
+              <li>
+                <strong>Główny temat badań:</strong> Ocena obszarów podatnych na ekstremalne opady i identyfikacja sytuacji synoptycznych z nimi związanych.
+              </li>
+              <li>
+                <strong>Dydaktyka:</strong> Ponad 215 godzin wykładów i ćwiczeń laboratoryjnych w ramach pięciu przedmiotów (<em>Meteorology and Climatology</em>, <em>Climates of the Earth</em>, <em>Climate Change</em>, <em>Climate Changes in the Past and Future Perspective</em>i <em>Strategies of Adaptation to Climate Change</em>).
+              </li>
+            </ul>
+          </div>
+          
+          <div class="border-l-2 border-navyaccent pl-4">
+            <div class="flex flex-wrap justify-between items-baseline gap-2">
+              <h3 class="font-bold text-base text-ink">Uniwersytet Teherański</h3>
+              <span class="font-mono text-xs font-semibold text-navyaccent">09.2016 – 02.2019</span>
+            </div>
+            <p class="text-sm font-semibold text-navyaccent">
+              Magister inżynier, zarządzanie zasobami wodnymi (1. miejsce w Iranie) • Teheran, Iran
+            </p>
+            <ul class="mt-2 space-y-1.5 text-sm text-gray-700 list-disc list-inside">
+              <li>
+                <strong>Temat badań:</strong> Wykrywanie wpływu zmian klimatu na powodzie w okresach historycznych i przyszłych.
+              </li>
+              <li>
+                <strong>Wybrane przedmioty:</strong> meteorologia i klimatologia, mechanika płynów, zaawansowana matematyka inżynierska, termodynamika, hydrometeorologia i równania różniczkowe.
+              </li>
+            </ul>
+          </div>
+          
+          <div class="border-l-2 border-gray-300 pl-4">
+            <div class="flex flex-wrap justify-between items-baseline gap-2">
+              <h3 class="font-bold text-base text-ink">University of Mohaghegh Ardabili</h3>
+              <span class="font-mono text-xs font-semibold text-navyaccent">09.2012 – 03.2016</span>
+            </div>
+            <p class="text-sm font-semibold text-mutedtext">
+              Inżynier, inżynieria wodna (Katedra Meteorologii i Klimatologii) • Iran
+            </p>
+            <p class="mt-1.5 text-sm text-gray-700">
+              <strong>Wybrane przedmioty:</strong> meteorologia i klimatologia, meteorologia, mechanika płynów, zaawansowana matematyka inżynierska i termodynamika.
+            </p>
+          </div>
+        </div>
+      </div>
+      
+      <div class="space-y-6">
+        <div class="bg-white border border-borderline p-6 sm:p-8">
+          <div class="border-b border-tealaccent/30 pb-2 mb-6">
+            <h2 class="text-lg font-bold uppercase tracking-wider text-tealaccent">
+              Doświadczenie zawodowe
+            </h2>
+          </div>
+
+          <div class="space-y-6">
+            
+            <div class="border-l-2 border-tealaccent pl-4">
+              <div class="flex flex-wrap justify-between items-baseline gap-2">
+                <h3 class="font-bold text-base text-ink">Uniwersytet w Uppsali</h3>
+                <span class="font-mono text-xs font-semibold text-navyaccent">11.2025 – 12.2025</span>
+              </div>
+              <p class="text-sm font-semibold text-tealaccent">
+                Staż (nauki o atmosferze / analiza danych) • Uppsala, Szwecja
+              </p>
+              <p class="text-xs text-mutedtext mt-0.5">
+                Pod opieką naukową: <strong>Prof. Gabriele Messori</strong>
+              </p>
+              <ul class="mt-2 space-y-1.5 text-sm text-gray-700 list-disc list-inside">
+                <li>Zaawansowana analiza danych klimatycznych dotyczących ekstremalnych opadów i dynamiki atmosfery.</li>
+                <li>Badanie i wyjaśnianie rozbieżności między zbiorami danych o ekstremalnych opadach.</li>
+                <li>Współpraca z ekspertami od dynamiki atmosfery i fizycznych mechanizmów ekstremalnej pogody.</li>
+              </ul>
+            </div>
+            
+            <div class="border-l-2 border-navyaccent pl-4">
+              <div class="flex flex-wrap justify-between items-baseline gap-2">
+                <h3 class="font-bold text-base text-ink">Iran Water Resources Management Company</h3>
+                <span class="font-mono text-xs font-semibold text-navyaccent">03.2019 – 03.2021</span>
+              </div>
+              <p class="text-sm font-semibold text-navyaccent">
+                Specjalista ds. zasobów wodnych (pełny etat) • Ministerstwo Energii, urząd regionalny, Iran
+              </p>
+              <p class="mt-1.5 text-sm text-gray-700">
+                Ocena hydrometeorologiczna, planowanie regionalnych zasobów wodnych i ocena ryzyka klimatycznego w administracji regionalnej Ministerstwa Energii.
+              </p>
+            </div>
+          </div>
+        </div>
+        
+        <div class="bg-white border border-borderline p-6 sm:p-8">
+          <div class="border-b border-tealaccent/30 pb-2 mb-4">
+            <h2 class="text-lg font-bold uppercase tracking-wider text-tealaccent">
+              Szkoły letnie i zimowe
+            </h2>
+          </div>
+          <ul class="space-y-2.5 text-sm text-gray-800">
+            <li class="flex justify-between items-start gap-3">
+              <span><strong>CLIMES Summer School</strong>, Swedish Centre for Impacts of Climate Extremes, Uppsala, Szwecja</span>
+              <span class="font-mono text-xs font-bold text-navyaccent shrink-0">2026</span>
+            </li>
+            <li class="flex justify-between items-start gap-3">
+              <span><strong>10th CNR-ISAC Summer School</strong> on Severe Weather in a Changing Climate, CNR-ISAC, Włochy</span>
+              <span class="font-mono text-xs font-bold text-navyaccent shrink-0">2025</span>
+            </li>
+            <li class="flex justify-between items-start gap-3">
+              <span><strong>Una Europa Summer School:</strong> AI and Creativity, Uniwersytet Paris 1 Panthéon-Sorbonne, Francja</span>
+              <span class="font-mono text-xs font-bold text-navyaccent shrink-0">2025</span>
+            </li>
+            <li class="flex justify-between items-start gap-3">
+              <span><strong>Winter School of AI and Innovation</strong>, Uniwersytet Warszawski, Polska</span>
+              <span class="font-mono text-xs font-bold text-navyaccent shrink-0">2025</span>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- Conferences -->
+    <section id="conferences" class="bg-white border border-borderline p-6 sm:p-8">
+      <div class="border-b border-tealaccent/30 pb-2 mb-5">
+        <h2 class="text-lg font-bold uppercase tracking-wider text-tealaccent">
+          Wystąpienia i materiały konferencyjne
+        </h2>
+      </div>
+
+      <ul class="space-y-4">
+        <li class="flex items-start gap-3 text-sm sm:text-base">
+          <span class="text-navyaccent font-bold mt-0.5">▪</span>
+          <div class="flex-1">
+            <div class="flex flex-wrap items-center gap-2">
+              <span class="px-1.5 py-0.5 bg-tealaccent text-white font-mono text-[11px] uppercase">Referat</span>
+              <span class="font-bold text-ink">A Multi-Model Risk Assessment of Extreme Precipitation Hazards in North-Central EU</span>
+              <span class="font-mono text-xs font-bold text-navyaccent">(2026)</span>
+            </div>
+            <p class="text-sm text-gray-700 mt-0.5">
+              <em>EMS Annual Meeting</em>, Utrecht, Holandia —
+              <a href="https://doi.org/10.5194/ems2026-20" target="_blank" rel="noopener noreferrer" class="font-mono text-xs text-navyaccent hover:text-tealaccent underline">
+                https://doi.org/10.5194/ems2026-20
+              </a>
+            </p>
+          </div>
+        </li>
+
+        <li class="flex items-start gap-3 text-sm sm:text-base">
+          <span class="text-navyaccent font-bold mt-0.5">▪</span>
+          <div class="flex-1">
+            <div class="flex flex-wrap items-center gap-2">
+              <span class="px-1.5 py-0.5 bg-tealaccent text-white font-mono text-[11px] uppercase">Referat</span>
+              <span class="font-bold text-ink">Climate Driven Risk Assessment: Identifying Susceptible Areas and Future Shifts in Extreme Precipitation Across North-Central Europe</span>
+              <span class="font-mono text-xs font-bold text-navyaccent">(2026)</span>
+            </div>
+            <p class="text-sm text-gray-700 mt-0.5">
+              <em>EGU General Assembly</em>, Wiedeń, Austria —
+              <a href="https://doi.org/10.5194/egusphere-egu26-792" target="_blank" rel="noopener noreferrer" class="font-mono text-xs text-navyaccent hover:text-tealaccent underline">
+                https://doi.org/10.5194/egusphere-egu26-792
+              </a>
+            </p>
+          </div>
+        </li>
+
+        <li class="flex items-start gap-3 text-sm sm:text-base">
+          <span class="text-navyaccent font-bold mt-0.5">▪</span>
+          <div class="flex-1">
+            <div class="flex flex-wrap items-center gap-2">
+              <span class="px-1.5 py-0.5 bg-tealaccent text-white font-mono text-[11px] uppercase">Referat</span>
+              <span class="font-bold text-ink">Extreme Precipitation Risk Assessment of North-Central Europe</span>
+              <span class="font-mono text-xs font-bold text-navyaccent">(2026)</span>
+            </div>
+            <p class="text-sm text-gray-700 mt-0.5">
+              <em>Ogólnopolska konferencja naukowa „Współczesne problemy klimatologii”</em>, Łódź, Polska —
+              <a href="https://www.geo.uni.lodz.pl/" target="_blank" rel="noopener noreferrer" class="font-mono text-xs text-navyaccent hover:text-tealaccent underline">
+                Miejsce konferencji (Uniwersytet Łódzki)
+              </a>
+            </p>
+          </div>
+        </li>
+
+        <li class="flex items-start gap-3 text-sm sm:text-base">
+          <span class="text-navyaccent font-bold mt-0.5">▪</span>
+          <div class="flex-1">
+            <div class="flex flex-wrap items-center gap-2">
+              <span class="px-1.5 py-0.5 bg-tealaccent text-white font-mono text-[11px] uppercase">Referat</span>
+              <span class="font-bold text-ink">Extreme Precipitation in the Middle East: Challenges for Sustainable Development</span>
+              <span class="font-mono text-xs font-bold text-navyaccent">(2025)</span>
+            </div>
+            <p class="text-sm text-gray-700 mt-0.5">
+              <em>GEOTRENDS 4th International Conference</em>, Wrocław, Polska —
+              <a href="https://geotrends.uni.wroc.pl/" target="_blank" rel="noopener noreferrer" class="font-mono text-xs text-navyaccent hover:text-tealaccent underline">
+                Strona konferencji GEOTRENDS
+              </a>
+            </p>
+          </div>
+        </li>
+
+        <li class="flex items-start gap-3 text-sm sm:text-base">
+          <span class="text-navyaccent font-bold mt-0.5">▪</span>
+          <div class="flex-1">
+            <div class="flex flex-wrap items-center gap-2">
+              <span class="px-1.5 py-0.5 bg-navyaccent text-white font-mono text-[11px] uppercase">Poster</span>
+              <span class="font-bold text-ink">A 160-Year Analysis of Extreme Precipitation Hazard Shifts in Western Asia</span>
+              <span class="font-mono text-xs font-bold text-navyaccent">(2025)</span>
+            </div>
+            <p class="text-sm text-gray-700 mt-0.5">
+              <em>EMS Annual Meeting</em>, Lublana, Słowenia —
+              <a href="https://doi.org/10.5194/ems2025-596" target="_blank" rel="noopener noreferrer" class="font-mono text-xs text-navyaccent hover:text-tealaccent underline">
+                https://doi.org/10.5194/ems2025-596
+              </a>
+            </p>
+          </div>
+        </li>
+
+        <li class="flex items-start gap-3 text-sm sm:text-base">
+          <span class="text-navyaccent font-bold mt-0.5">▪</span>
+          <div class="flex-1">
+            <div class="flex flex-wrap items-center gap-2">
+              <span class="px-1.5 py-0.5 bg-tealaccent text-white font-mono text-[11px] uppercase">Referat</span>
+              <span class="font-bold text-ink">High-Risk Zones for Heavy Rainfall in Arid and Semi-Arid Regions Based on AR6 Climate Projections</span>
+              <span class="font-mono text-xs font-bold text-navyaccent">(2025)</span>
+            </div>
+            <p class="text-sm text-gray-700 mt-0.5">
+              <em>International Conference on Energy and Meteorology (ICEM)</em>, Padwa, Włochy —
+              <a href="https://www.wemcouncil.org/wp/icem2025/" target="_blank" rel="noopener noreferrer" class="font-mono text-xs text-navyaccent hover:text-tealaccent underline">
+                Strona konferencji ICEM 2025
+              </a>
+            </p>
+          </div>
+        </li>
+
+        <li class="flex items-start gap-3 text-sm sm:text-base">
+          <span class="text-navyaccent font-bold mt-0.5">▪</span>
+          <div class="flex-1">
+            <div class="flex flex-wrap items-center gap-2">
+              <span class="px-1.5 py-0.5 bg-tealaccent text-white font-mono text-[11px] uppercase">Referat</span>
+              <span class="font-bold text-ink">Assessing Susceptible Areas for Extreme Precipitation in the Middle East</span>
+              <span class="font-mono text-xs font-bold text-navyaccent">(2025)</span>
+            </div>
+            <p class="text-sm text-gray-700 mt-0.5">
+              <em>EGU General Assembly</em>, Wiedeń, Austria —
+              <a href="https://doi.org/10.5194/egusphere-egu25-903" target="_blank" rel="noopener noreferrer" class="font-mono text-xs text-navyaccent hover:text-tealaccent underline">
+                https://doi.org/10.5194/egusphere-egu25-903
+              </a>
+            </p>
+          </div>
+        </li>
+
+        <li class="flex items-start gap-3 text-sm sm:text-base">
+          <span class="text-navyaccent font-bold mt-0.5">▪</span>
+          <div class="flex-1">
+            <div class="flex flex-wrap items-center gap-2">
+              <span class="px-1.5 py-0.5 bg-tealaccent text-white font-mono text-[11px] uppercase">Referat</span>
+              <span class="font-bold text-ink">Long-Term Trends in Extreme Precipitation Events: A Comprehensive Analysis Using ERA5</span>
+              <span class="font-mono text-xs font-bold text-navyaccent">(2024)</span>
+            </div>
+            <p class="text-sm text-gray-700 mt-0.5">
+              <em>EMS Annual Meeting</em>, Barcelona, Hiszpania —
+              <a href="https://doi.org/10.5194/ems2024-479" target="_blank" rel="noopener noreferrer" class="font-mono text-xs text-navyaccent hover:text-tealaccent underline">
+                https://doi.org/10.5194/ems2024-479
+              </a>
+            </p>
+          </div>
+        </li>
+
+        <li class="flex items-start gap-3 text-sm sm:text-base">
+          <span class="text-navyaccent font-bold mt-0.5">▪</span>
+          <div class="flex-1">
+            <div class="flex flex-wrap items-center gap-2">
+              <span class="px-1.5 py-0.5 bg-tealaccent text-white font-mono text-[11px] uppercase">Referat</span>
+              <span class="font-bold text-ink">Applying the ERA-5 Reanalyses Data to the Assessments of Vulnerable Areas over Middle East</span>
+              <span class="font-mono text-xs font-bold text-navyaccent">(2024)</span>
+            </div>
+            <p class="text-sm text-gray-700 mt-0.5">
+              <em>Ogólnopolska konferencja naukowa młodych badaczy</em>, Kraków, Polska —
+              <a href="https://geo.uj.edu.pl/" target="_blank" rel="noopener noreferrer" class="font-mono text-xs text-navyaccent hover:text-tealaccent underline">
+                Strona Uniwersytetu Jagiellońskiego
+              </a>
+            </p>
+          </div>
+        </li>
+      </ul>
+    </section>
+
+    <!-- Publications -->
+    <section id="publications" class="bg-white border border-borderline p-6 sm:p-8 space-y-8">
+      <div>
+        <div class="border-b border-tealaccent/30 pb-2 mb-5">
+          <h2 class="text-lg font-bold uppercase tracking-wider text-tealaccent">
+            Pełna lista publikacji
+          </h2>
+        </div>
+
+        <h3 class="text-xs font-bold uppercase tracking-wider text-navyaccent mb-3">
+          Recenzowane artykuły i prace w przygotowaniu
+        </h3>
+        <ol class="space-y-4 list-decimal list-inside text-sm sm:text-base text-gray-800">
+          <li>
+            <strong>Fakour, P.</strong>, Ustrnul, Z., and Messori, G. (2026).
+            <em>Climate Driven Risk Assessment: Identifying Susceptible Areas and Future Shifts in Extreme Precipitation Across North-Central Europe.</em>
+            <strong>Scientific Reports</strong>.
+            <a href="https://doi.org/10.1038/s41598-026-65636-9" target="_blank" rel="noopener noreferrer" class="font-mono text-xs text-navyaccent hover:text-tealaccent underline ml-1">
+              DOI: 10.1038/s41598-026-65636-9
+            </a>
+          </li>
+          <li>
+            <strong>Fakour, P.</strong>, Ustrnul, Z., and Bavani, ARM. (2026).
+            <em>From Past to Future: Risk Assessment and Identification of Susceptible Areas to Extreme Precipitation Under Changing Climate Across the Middle East.</em>
+            <strong>International Journal of Climatology</strong>.
+            <a href="https://doi.org/10.1002/joc.70250" target="_blank" rel="noopener noreferrer" class="font-mono text-xs text-navyaccent hover:text-tealaccent underline ml-1">
+              DOI: 10.1002/joc.70250
+            </a>
+          </li>
+          <li>
+            <strong>Fakour, P.</strong>, Ustrnul, Z., and Wypych, A. (2025).
+            <em>Risk Assessment of Extreme Precipitation in Northwest Iran in the Light of Changing Climate.</em>
+            <strong>International Journal of Climatology</strong>.
+            <a href="https://doi.org/10.1002/joc.8854" target="_blank" rel="noopener noreferrer" class="font-mono text-xs text-navyaccent hover:text-tealaccent underline ml-1">
+              DOI: 10.1002/joc.8854
+            </a>
+          </li>
+          <li>
+            Vahdati, K., Massah Bavani, A., Khosh-Khui, M., <strong>Fakour, P.</strong>, and Sarikhani, S. (2019).
+            <em>Applying the AOGCM-AR5 Models to the Assessments of Land Suitability for Cultivation in Response to Climate Change: A Case Study of Iran.</em>
+            <strong>PLOS ONE</strong>.
+            <a href="https://doi.org/10.1371/journal.pone.0218725" target="_blank" rel="noopener noreferrer" class="font-mono text-xs text-navyaccent hover:text-tealaccent underline ml-1">
+              DOI: 10.1371/journal.pone.0218725
+            </a>
+          </li>
+          <li>
+            Vahdati, K., Massah Bavani, A., Khosh-khui, M., <strong>Fakour, P.</strong>, and Sarikhani Khorami, S. (2018).
+            <em>Land Suitability Classification for Persian Walnut Cultivation in Iran Using Geographic Information System (GIS).</em>
+            <strong>Iranian Journal of Horticultural Science and Technology</strong>.
+            <a href="https://journal-irshs.ir/article-1-298-en.html" target="_blank" rel="noopener noreferrer" class="font-mono text-xs text-navyaccent hover:text-tealaccent underline ml-1">
+              Link do artykułu
+            </a>
+          </li>
+          <li>
+            <strong>Fakour, P.</strong>, et al. (w przygotowaniu).
+            <em>Regional Impacts of Large-scale Circulation Patterns on Extreme Precipitation in Northwest Iran.</em>
+            <span class="font-mono text-xs text-mutedtext">[Manuskrypt gotowy do wysłania]</span>
+          </li>
+        </ol>
+      </div>
+      
+      <div class="pt-4 border-t border-borderline">
+        <h3 class="text-xs font-bold uppercase tracking-wider text-navyaccent mb-3">
+          Złożone manuskrypty (współautor)
+        </h3>
+        <ul class="space-y-3 list-disc list-inside text-sm sm:text-base text-gray-800">
+          <li>
+            Wypych, A., Sulikowska, A., Mitka, K., and <strong>Fakour, P.</strong> (2026).
+            <em>Three Centuries of Thermal Variability and Change in Kraków: Observations from 1792–2025 and Projections to 2100.</em>
+            <span class="italic text-mutedtext">Złożono do International Journal of Climatology.</span>
+          </li>
+          <li>
+            Salehi, H., Pourinezhad, M. S., Soheili, M., Razeghi Haghighi, A., <strong>Fakour, P.</strong>, Ghazi, B., Pirasteh, S., and Tabari, H. (2026).
+            <em>ANAHITA: A Nationwide Archive of High-resolution Iranian Temperature and Precipitation. Daily 0.04° Precipitation and Temperature Data for Iran, 1990–2019.</em>
+            <span class="italic text-mutedtext">Złożono do Scientific Data.</span>
+          </li>
+        </ul>
+      </div>
+      
+      <div class="pt-4 border-t border-borderline">
+        <h3 class="text-xs font-bold uppercase tracking-wider text-navyaccent mb-2">
+          Recenzje naukowe (ponad 20)
+        </h3>
+        <p class="text-sm text-gray-700 mb-2">
+          Recenzuję oryginalne prace dla międzynarodowych czasopism:
+        </p>
+        <div class="flex flex-wrap gap-2">
+          <span class="px-2.5 py-1 bg-slate-100 border border-borderline text-xs italic font-semibold text-ink">International Journal of Climatology</span>
+          <span class="px-2.5 py-1 bg-slate-100 border border-borderline text-xs italic font-semibold text-ink">Scientific Reports</span>
+          <span class="px-2.5 py-1 bg-slate-100 border border-borderline text-xs italic font-semibold text-ink">Theoretical and Applied Climatology</span>
+          <span class="px-2.5 py-1 bg-slate-100 border border-borderline text-xs italic font-semibold text-ink">Journal of Water and Climate Change</span>
+          <span class="px-2.5 py-1 bg-slate-100 border border-borderline text-xs italic font-semibold text-ink">Pure and Applied Geophysics</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- Skills -->
+    <section id="skills" class="bg-white border border-borderline p-6 sm:p-8">
+      <div class="border-b border-tealaccent/30 pb-2 mb-6">
+        <h2 class="text-lg font-bold uppercase tracking-wider text-tealaccent">
+          Kompetencje techniczne i badawcze
+        </h2>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+        <div class="p-4 border border-borderline bg-paper">
+          <h3 class="text-sm font-bold text-navyaccent mb-1">Analiza klimatu i ekstremalnej pogody</h3>
+          <p class="text-sm text-gray-700">
+            Analiza ekstremalnych opadów i ekstremów klimatycznych, identyfikacja zdarzeń ekstremalnych, ocena zmienności czasowej i przestrzennej oraz zmian historycznych i prognozowanych.
+          </p>
+        </div>
+
+        <div class="p-4 border border-borderline bg-paper">
+          <h3 class="text-sm font-bold text-navyaccent mb-1">Ocena zagrożeń i skutków klimatycznych</h3>
+          <p class="text-sm text-gray-700">
+            Ocena zagrożeń klimatycznych, wskazywanie obszarów podatnych na ekstremalne zjawiska oraz analiza skutków i możliwych następstw.
+          </p>
+        </div>
+
+        <div class="p-4 border border-borderline bg-paper">
+          <h3 class="text-sm font-bold text-navyaccent mb-1">Zarządzanie danymi klimatycznymi</h3>
+          <p class="text-sm text-gray-700">
+            Przetwarzanie, kontrola jakości i analiza obserwacji stacyjnych, danych gridowych (E-Obs, ERA5) i projekcji z globalnych i regionalnych modeli klimatu (CMIP5/6, CORDEX, NEX-GDDP).
+          </p>
+        </div>
+
+        <div class="p-4 border border-borderline bg-paper">
+          <h3 class="text-sm font-bold text-navyaccent mb-1">Analiza statystyczna</h3>
+          <p class="text-sm text-gray-700">
+            Modelowanie statystyczne, wykrywanie trendów, wskaźniki ekstremów (ETCCDI), analiza szeregów czasowych i ocena zmienności klimatu.
+          </p>
+        </div>
+
+        <div class="p-4 border border-borderline bg-paper">
+          <h3 class="text-sm font-bold text-navyaccent mb-1">Programowanie i analiza danych</h3>
+          <p class="text-sm text-gray-700">
+            Programowanie naukowe, automatyzacja przetwarzania danych, analiza statystyczna i powtarzalne procedury obliczeniowe w językach <strong>Python</strong> i <strong>R</strong>.
+          </p>
+        </div>
+
+        <div class="p-4 border border-borderline bg-paper">
+          <h3 class="text-sm font-bold text-navyaccent mb-1">Analiza przestrzenna i wizualizacja</h3>
+          <p class="text-sm text-gray-700">
+            Analizy klimatyczne w GIS, przestrzenna ocena zagrożeń oraz przygotowanie i interpretacja map, danych przestrzennych i wizualizacji.
+          </p>
+        </div>
+
+        <div class="p-4 border border-borderline bg-paper">
+          <h3 class="text-sm font-bold text-navyaccent mb-1">Ewaluacja modeli i projekcje klimatu</h3>
+          <p class="text-sm text-gray-700">
+            Analiza i porównanie zespołów wielomodelowych, ocena wyników modeli, korekcja błędów i ocena przyszłych scenariuszy klimatycznych.
+          </p>
+        </div>
+
+        <div class="p-4 border border-borderline bg-paper">
+          <h3 class="text-sm font-bold text-navyaccent mb-1">Komunikacja naukowa i współpraca</h3>
+          <p class="text-sm text-gray-700">
+            Pisanie prac naukowych, publikacje recenzowane, wystąpienia międzynarodowe, współpraca interdyscyplinarna i dydaktyka.
+          </p>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Footer -->
+  <footer class="bg-white border-t border-borderline py-8">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4 text-sm text-mutedtext">
+      <div>
+        <p class="font-bold text-ink">Poya Fakour</p>
+        <p class="text-xs mt-0.5">
+          Doktorant nauk o Ziemi i środowisku • Uniwersytet Jagielloński, Kraków, Polska
+        </p>
+        <p class="text-xs mt-0.5 font-mono">
+          poya.fakour@doctoral.uj.edu.pl
+        </p>
+      </div>
+
+      <div class="flex flex-wrap items-center gap-3 text-xs font-semibold">
+        <a href="https://www.linkedin.com/in/poya-fakour/" target="_blank" rel="noopener noreferrer" class="hover:text-tealaccent">LinkedIn</a>
+        <span>/</span>
+        <a href="https://orcid.org/0000-0003-1011-5939" target="_blank" rel="noopener noreferrer" class="hover:text-tealaccent">ORCID</a>
+        <span>/</span>
+        <a href="https://scholar.google.com/citations?user=At-afZEAAAAJ&amp;hl=en&amp;oi=ao" target="_blank" rel="noopener noreferrer" class="hover:text-tealaccent">Google Scholar</a>
+        <span>/</span>
+        <a href="https://www.researchgate.net/profile/Poya-Fakour" target="_blank" rel="noopener noreferrer" class="hover:text-tealaccent">ResearchGate</a>
+        <span>/</span>
+        <a href="https://www.webofscience.com/wos/author/record/QNZ-8781-2026" target="_blank" rel="noopener noreferrer" class="hover:text-tealaccent">Web of Science</a>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    // Toggle mobile menu visibility
+    function toggleMobileMenu() {
+      const menu = document.getElementById('mobile-menu');
+      menu.classList.toggle('hidden');
+    }
+
+    // Show a short notification
+    let toastTimer = null;
+    function showToast(msg) {
+      const box = document.getElementById('toast-box');
+      const text = document.getElementById('toast-message');
+      text.textContent = msg;
+      box.classList.remove('hidden');
+      clearTimeout(toastTimer);
+      toastTimer = setTimeout(() => {
+        box.classList.add('hidden');
+      }, 4000);
+    }
+
+    function hideToast() {
+      document.getElementById('toast-box').classList.add('hidden');
+    }
+
+    // Copy email address
+    function copyEmail() {
+      const email = 'poya.fakour@doctoral.uj.edu.pl';
+      const tempInput = document.createElement('input');
+      tempInput.value = email;
+      document.body.appendChild(tempInput);
+      tempInput.select();
+      try {
+        document.execCommand('copy');
+        showToast('Skopiowano e-mail: ' + email);
+      } catch (err) {
+        showToast('E-mail: ' + email);
+      }
+      document.body.removeChild(tempInput);
+    }
+
+    // Show or hide the full article note
+    function toggleArticleText(sectionId, btn) {
+      const section = document.getElementById(sectionId);
+      const isHidden = section.classList.contains('hidden');
+      if (isHidden) {
+        section.classList.remove('hidden');
+        btn.textContent = 'Zwiń −';
+      } else {
+        section.classList.add('hidden');
+        btn.textContent = 'Czytaj całą notkę +';
+      }
+    }
+
+    // "Posted ... ago", calculated from data-posted="YYYY-MM-DD"
+    function timeAgo(dateText, now = new Date()) {
+      const [y, m, d] = dateText.split('-').map(Number);
+      const days = Math.round((Date.UTC(now.getFullYear(), now.getMonth(), now.getDate()) - Date.UTC(y, m - 1, d)) / 86400000);
+      let months = (now.getFullYear() - y) * 12 + (now.getMonth() + 1 - m);
+      if (now.getDate() < d) months -= 1;
+      const say = (n, unit) => new Intl.NumberFormat('pl', { style: 'unit', unit, unitDisplay: 'long' }).format(n);
+      const post = text => 'Opublikowano ' + text + ' temu';
+
+      if (days <= 0) return 'Opublikowano dzisiaj';
+      if (days < 7) return post(say(days, 'day'));
+      if (months < 1) return post(say(Math.floor(days / 7), 'week'));
+      if (months < 12) return post(say(months, 'month'));
+      const rest = months % 12;
+      return post(say(Math.floor(months / 12), 'year') + (rest ? ' i ' + say(rest, 'month') : ''));
+    }
+
+    document.querySelectorAll('[data-posted]').forEach(el => {
+      el.textContent = timeAgo(el.dataset.posted);
+    });
+  </script>
+
+</body></html>
